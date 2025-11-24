@@ -1,0 +1,29 @@
+#include <stdio.h>
+int Even(int starting_no, int ending_no) {
+    if ( starting_no > ending_no) {
+        return 0; 
+    }
+    if (starting_no % 2 == 0) {
+        printf("%d ", starting_no); }
+    return Even(starting_no + 1, ending_no);
+}
+int Odd(int  starting_no, int ending_no) {
+    if ( starting_no > ending_no) {
+        return 0;}
+    if (starting_no % 2 != 0) {
+        printf("%d ",  starting_no);}
+    return Odd( starting_no + 1, ending_no); }
+int main() {
+    int first , last ;
+    printf("Enter the starting number: ");
+    scanf("%d", &first);
+    printf("Enter the ending number: ");
+    scanf("%d", &last);
+    printf("Even numbers in the range are: ");
+    Even(first,last);
+    printf("\n");
+    printf("Odd numbers in the range are: ");
+    Odd(first, last);
+    printf("\n");
+   return 0;
+}
